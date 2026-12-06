@@ -4,11 +4,11 @@ cask "dockersockbridge" do
 
   on_macos do
     on_arm do
-      sha256 "5e1f9a003ea32fec183d44365a789c22f6fd5fd40c21abbb7614500bba8ac9d3"
+      sha256 "f899c9d9a7de9f8f601d00876cb4fa14b762a83cf477373a07bb596ac2cd1107"
       url "https://github.com/inn0le/dockersockbridge/releases/download/v#{version}/dockersockbridge_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ee3cb5139f80cae4ce19b27124925b06bddbab8b7046d3cd66bf6f6eca00d0c8"
+      sha256 "7337f9ea0b82f2dd2c7dd07394aaac7e2d9a40e1d4b31c5e1c08be80668e5fc0"
       url "https://github.com/inn0le/dockersockbridge/releases/download/v#{version}/dockersockbridge_#{version}_darwin_amd64.tar.gz"
     end
   end
